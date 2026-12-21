@@ -1,0 +1,4 @@
+Meal,Meal type,Date,Calories,Protein g,Carbs g,Fat g,Foods
+"Lunch: chicken, rice and dal",Lunch,2026-12-18T13:30:00Z,720,58,64,22,"150g cooked chicken (assumed plain); 180g cooked rice; 1 bowl dal (assumed 1 tsp oil). Estimated."
+"Snack: fruit yogurt 100g",Snack,2026-12-18T11:00:00Z,104,3.6,15.3,3.1,"Label values per 100g."
+"Dinner: katsu curry bowl",Dinner,2026-12-18T14:30:00Z,800,35,90,32,"Restaurant bowl; no published nutrition found; typical values assumed. Estimated."
