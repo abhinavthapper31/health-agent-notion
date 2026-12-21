@@ -1,7 +1,7 @@
 # Health Agent — voice meal logging into Notion
 
-Calorie apps charge premium for custom targets and trend charts, and lock your
-history in their database. This project replaces that with an AI agent workflow:
+In the big calorie apps, voice/AI logging and long-range trend charts are
+premium features, and your history lives in their database. This project replaces that with an AI agent workflow:
 say what you ate, the agent logs it into Notion, verifies the write, refreshes a
 dashboard, and tells you what is left of today's budget.
 
@@ -13,8 +13,8 @@ dashboard, and tells you what is left of today's budget.
 
 Logging is the product in every calorie app, and logging is miserable: search a
 food database, pick from forty near-identical entries, adjust a serving slider.
-The data that matters — custom macro targets, fasting stats, date-range trends —
-sits behind a paywall.
+The parts that would make it bearable — logging by voice instead of searching,
+trends beyond a week, fasting stats — sit behind a paywall.
 
 An agent with write access to a system of record removes the friction and keeps
 the data mine.
