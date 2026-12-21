@@ -78,7 +78,7 @@ friction removed from something done three times a day.
 
 ## Status
 
-In daily personal use since December 2026. Blog post: _link to be added_.
+Write-up: [Calorie apps charge for this. My AI agent does it by voice, into Notion, for free.](https://dev.to/abhinavthapper31/calorie-apps-charge-for-this-my-ai-agent-does-it-by-voice-into-notion-for-free-h1l)
 
 ## Roadmap
 
