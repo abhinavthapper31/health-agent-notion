@@ -19,6 +19,28 @@ trends beyond a week, fasting stats — sit behind a paywall.
 An agent with write access to a system of record removes the friction and keeps
 the data mine.
 
+![Dashboard: today's remaining budget, calories and protein vs target](docs/images/dashboard-today.jpg)
+
+![Dashboard: calorie and protein trends over a custom range](docs/images/dashboard-calories-protein.jpg)
+
+![Dashboard: fasting duration and macro split](docs/images/dashboard-fasting-macros.jpg)
+
+## Quickstart
+
+Set it up in your own Notion in about 20 minutes: [docs/quickstart.md](docs/quickstart.md).
+Two databases, one logging contract for your agent, then log by voice or text.
+
+## Real usage
+
+This is not a demo dataset — it is my actual daily logging, started
+December 2026 while losing weight from 92 kg toward 72–73 kg. One honest
+week, 19–25 December 2026 (holiday week at home, the hardest logging
+conditions): every meal and fast logged by voice/text, averaging
+~2,236 kcal/day against a 1,900–2,000 target and ~135 g protein/day against
+a 120 g goal, with fasts mostly 15h+. Over target on calories, on target on
+protein and fasting — and visible as numbers, which is the point. A system
+you only use on good weeks is a demo; this one logged Christmas dinner too.
+
 ## Architecture
 
 ```
